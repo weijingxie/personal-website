@@ -1,0 +1,23 @@
+name: refresh-geonode
+on:
+  schedule:
+    - cron: "23 19 * * *" # 每天 03:23 北京时间（UTC 19:23）
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 refresh_geonode.py
+      - run: |
+          if git diff --quiet geonode.yaml; then
+            echo "no change"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add geonode.yaml
+            git commit -m "refresh geonode free proxies"
+            git push
+          fi
