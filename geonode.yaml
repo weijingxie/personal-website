@@ -1,40 +1,40 @@
-# GeoNode 免费代理 2026-12-25 07:30 CST 自动刷新（elite 高匿，公开代理，失效快，勿登重要账号）
+# GeoNode 免费代理 2026-12-26 07:27 CST 自动刷新（elite 高匿，公开代理，失效快，勿登重要账号）
 mixed-port: 7890
 allow-lan: true
 mode: rule
 log-level: info
 
 proxies:
-  - {name: "免费-MD-01", type: socks5, server: 85.122.114.135, port: 10808, udp: true}
-  - {name: "免费-CZ-02", type: socks5, server: 77.92.222.171, port: 1080, udp: true}
-  - {name: "免费-HU-03", type: socks5, server: 185.47.162.118, port: 1080, udp: true}
-  - {name: "免费-RO-04", type: socks5, server: 46.97.43.162, port: 1080, udp: true}
-  - {name: "免费-CZ-05", type: socks5, server: 31.192.68.194, port: 1080, udp: true}
-  - {name: "免费-JP-06", type: socks5, server: 45.192.197.165, port: 5555, udp: true}
-  - {name: "免费-UA-07", type: http, server: 130.0.239.40, port: 10001}
-  - {name: "免费-LT-08", type: socks5, server: 78.63.115.20, port: 8899, udp: true}
-  - {name: "免费-PL-09", type: socks5, server: 57.128.249.250, port: 9052, udp: true}
-  - {name: "免费-KH-10", type: socks5, server: 157.85.64.237, port: 1080, udp: true}
-  - {name: "免费-RU-11", type: socks5, server: 93.123.189.213, port: 1080, udp: true}
-  - {name: "免费-HK-12", type: socks5, server: 47.82.83.43, port: 1011, udp: true}
-  - {name: "免费-PK-13", type: http, server: 157.10.226.93, port: 8080}
-  - {name: "免费-RU-14", type: socks5, server: 46.180.156.142, port: 10800, udp: true}
-  - {name: "免费-UZ-15", type: http, server: 87.192.231.122, port: 3128}
-  - {name: "免费-AL-16", type: socks5, server: 192.109.219.92, port: 1080, udp: true}
-  - {name: "免费-US-17", type: http, server: 174.138.161.197, port: 8254}
-  - {name: "免费-HK-18", type: socks5, server: 103.214.143.80, port: 1083, udp: true}
-  - {name: "免费-US-19", type: socks5, server: 38.255.17.231, port: 40001, udp: true}
-  - {name: "免费-RU-20", type: socks5, server: 95.80.120.246, port: 1080, udp: true}
-  - {name: "免费-DE-21", type: socks5, server: 212.113.116.14, port: 7777, udp: true}
-  - {name: "免费-DE-22", type: socks5, server: 167.235.2.84, port: 10801, udp: true}
-  - {name: "免费-VN-23", type: socks5, server: 118.71.116.206, port: 1080, udp: true}
-  - {name: "免费-US-24", type: socks5, server: 38.255.17.19, port: 40001, udp: true}
-  - {name: "免费-NL-25", type: http, server: 145.220.226.38, port: 8080}
-  - {name: "免费-DE-26", type: socks5, server: 188.245.98.117, port: 8089, udp: true}
-  - {name: "免费-KZ-27", type: socks5, server: 217.151.230.186, port: 9055, udp: true}
-  - {name: "免费-JP-28", type: http, server: 43.167.165.123, port: 10808}
-  - {name: "免费-RO-29", type: socks5, server: 31.14.20.246, port: 1080, udp: true}
-  - {name: "免费-US-30", type: socks5, server: 38.18.230.153, port: 8888, udp: true}
+  - {name: "免费-US-01", type: http, server: 174.138.163.51, port: 36087}
+  - {name: "免费-NL-02", type: http, server: 145.220.226.28, port: 8080}
+  - {name: "免费-TR-03", type: socks5, server: 83.217.9.235, port: 2080, udp: true}
+  - {name: "免费-AT-04", type: http, server: 80.64.140.192, port: 31337}
+  - {name: "免费-PL-05", type: socks5, server: 95.215.234.228, port: 1080, udp: true}
+  - {name: "免费-UA-06", type: socks5, server: 5.58.178.99, port: 1080, udp: true}
+  - {name: "免费-NL-07", type: http, server: 145.220.226.118, port: 8080}
+  - {name: "免费-SG-08", type: http, server: 50.7.252.2, port: 8088}
+  - {name: "免费-US-09", type: http, server: 31.169.125.138, port: 3129}
+  - {name: "免费-CN-10", type: socks5, server: 221.176.85.231, port: 1080, udp: true}
+  - {name: "免费-HK-11", type: socks5, server: 47.83.197.140, port: 20000, udp: true}
+  - {name: "免费-US-12", type: socks5, server: 206.246.26.1, port: 1080, udp: true}
+  - {name: "免费-US-13", type: http, server: 108.181.246.55, port: 9898}
+  - {name: "免费-ZW-14", type: socks5, server: 197.211.242.45, port: 1080, udp: true}
+  - {name: "免费-KH-15", type: http, server: 110.74.199.212, port: 8080}
+  - {name: "免费-MY-16", type: socks5, server: 47.250.115.134, port: 1080, udp: true}
+  - {name: "免费-TR-17", type: socks5, server: 212.252.73.120, port: 1080, udp: true}
+  - {name: "免费-KZ-18", type: http, server: 82.115.60.51, port: 80}
+  - {name: "免费-RU-19", type: socks5, server: 91.185.49.22, port: 1080, udp: true}
+  - {name: "免费-RU-20", type: socks5, server: 176.119.168.162, port: 1080, udp: true}
+  - {name: "免费-UZ-21", type: http, server: 87.192.231.122, port: 3128}
+  - {name: "免费-UA-22", type: socks5, server: 91.193.125.119, port: 1080, udp: true}
+  - {name: "免费-SY-23", type: socks5, server: 178.253.99.32, port: 1080, udp: true}
+  - {name: "免费-GB-24", type: http, server: 90.199.13.216, port: 8080}
+  - {name: "免费-RU-25", type: socks5, server: 92.124.152.191, port: 1080, udp: true}
+  - {name: "免费-RU-26", type: socks5, server: 176.197.114.86, port: 1080, udp: true}
+  - {name: "免费-PE-27", type: http, server: 161.132.45.20, port: 1084}
+  - {name: "免费-BA-28", type: socks5, server: 185.98.1.58, port: 1080, udp: true}
+  - {name: "免费-PK-29", type: http, server: 125.209.80.146, port: 8080}
+  - {name: "免费-RU-30", type: socks5, server: 83.237.214.70, port: 1080, udp: true}
 
 proxy-groups:
   - name: PROXY
@@ -42,36 +42,36 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - "免费-MD-01"
-      - "免费-CZ-02"
-      - "免费-HU-03"
-      - "免费-RO-04"
-      - "免费-CZ-05"
-      - "免费-JP-06"
-      - "免费-UA-07"
-      - "免费-LT-08"
-      - "免费-PL-09"
-      - "免费-KH-10"
-      - "免费-RU-11"
-      - "免费-HK-12"
-      - "免费-PK-13"
-      - "免费-RU-14"
-      - "免费-UZ-15"
-      - "免费-AL-16"
-      - "免费-US-17"
-      - "免费-HK-18"
-      - "免费-US-19"
+      - "免费-US-01"
+      - "免费-NL-02"
+      - "免费-TR-03"
+      - "免费-AT-04"
+      - "免费-PL-05"
+      - "免费-UA-06"
+      - "免费-NL-07"
+      - "免费-SG-08"
+      - "免费-US-09"
+      - "免费-CN-10"
+      - "免费-HK-11"
+      - "免费-US-12"
+      - "免费-US-13"
+      - "免费-ZW-14"
+      - "免费-KH-15"
+      - "免费-MY-16"
+      - "免费-TR-17"
+      - "免费-KZ-18"
+      - "免费-RU-19"
       - "免费-RU-20"
-      - "免费-DE-21"
-      - "免费-DE-22"
-      - "免费-VN-23"
-      - "免费-US-24"
-      - "免费-NL-25"
-      - "免费-DE-26"
-      - "免费-KZ-27"
-      - "免费-JP-28"
-      - "免费-RO-29"
-      - "免费-US-30"
+      - "免费-UZ-21"
+      - "免费-UA-22"
+      - "免费-SY-23"
+      - "免费-GB-24"
+      - "免费-RU-25"
+      - "免费-RU-26"
+      - "免费-PE-27"
+      - "免费-BA-28"
+      - "免费-PK-29"
+      - "免费-RU-30"
 
 rules:
   - MATCH,PROXY
