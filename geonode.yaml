@@ -1,4 +1,4 @@
-# GeoNode 免费代理 2027-01-01 08:45 CST 自动刷新（elite 高匿，公开代理，失效快，勿登重要账号）
+# GeoNode 免费代理 2027-01-02 08:46 CST 自动刷新（elite 高匿，公开代理，失效快，勿登重要账号）
 mixed-port: 7890
 allow-lan: true
 mode: rule
@@ -24,17 +24,17 @@ proxies:
   - {name: "免费-HK-17", type: http, server: 96.126.179.168, port: 8080}
   - {name: "免费-NL-18", type: http, server: 45.114.60.178, port: 3128}
   - {name: "免费-DE-19", type: socks5, server: 49.12.188.170, port: 3001, udp: true}
-  - {name: "免费-AR-20", type: socks5, server: 181.197.237.39, port: 1080, udp: true}
-  - {name: "免费-KH-21", type: http, server: 49.156.39.10, port: 8080}
-  - {name: "免费-ID-22", type: http, server: 172.232.236.77, port: 8888}
-  - {name: "免费-US-23", type: socks5, server: 152.67.221.233, port: 8008, udp: true}
-  - {name: "免费-PK-24", type: http, server: 103.4.94.124, port: 8080}
-  - {name: "免费-ID-25", type: socks5, server: 103.236.190.197, port: 1080, udp: true}
-  - {name: "免费-US-26", type: socks5, server: 142.54.237.38, port: 4145, udp: true}
-  - {name: "免费-UA-27", type: socks5, server: 194.44.130.218, port: 1080, udp: true}
-  - {name: "免费-ID-28", type: socks5, server: 103.84.140.24, port: 1080, udp: true}
-  - {name: "免费-US-29", type: socks5, server: 68.1.210.163, port: 4145, udp: true}
-  - {name: "免费-US-30", type: socks5, server: 216.86.189.254, port: 1080, udp: true}
+  - {name: "免费-KH-20", type: http, server: 49.156.39.10, port: 8080}
+  - {name: "免费-ID-21", type: http, server: 172.232.236.77, port: 8888}
+  - {name: "免费-US-22", type: socks5, server: 152.67.221.233, port: 8008, udp: true}
+  - {name: "免费-PK-23", type: http, server: 103.4.94.124, port: 8080}
+  - {name: "免费-ID-24", type: socks5, server: 103.236.190.197, port: 1080, udp: true}
+  - {name: "免费-US-25", type: socks5, server: 142.54.237.38, port: 4145, udp: true}
+  - {name: "免费-UA-26", type: socks5, server: 194.44.130.218, port: 1080, udp: true}
+  - {name: "免费-US-27", type: socks5, server: 68.1.210.163, port: 4145, udp: true}
+  - {name: "免费-US-28", type: socks5, server: 216.86.189.254, port: 1080, udp: true}
+  - {name: "免费-US-29", type: socks5, server: 104.37.135.145, port: 4145, udp: true}
+  - {name: "免费-KH-30", type: http, server: 103.11.218.223, port: 8787}
 
 proxy-groups:
   - name: PROXY
@@ -61,17 +61,17 @@ proxy-groups:
       - "免费-HK-17"
       - "免费-NL-18"
       - "免费-DE-19"
-      - "免费-AR-20"
-      - "免费-KH-21"
-      - "免费-ID-22"
-      - "免费-US-23"
-      - "免费-PK-24"
-      - "免费-ID-25"
-      - "免费-US-26"
-      - "免费-UA-27"
-      - "免费-ID-28"
+      - "免费-KH-20"
+      - "免费-ID-21"
+      - "免费-US-22"
+      - "免费-PK-23"
+      - "免费-ID-24"
+      - "免费-US-25"
+      - "免费-UA-26"
+      - "免费-US-27"
+      - "免费-US-28"
       - "免费-US-29"
-      - "免费-US-30"
+      - "免费-KH-30"
 
 rules:
   - MATCH,PROXY
